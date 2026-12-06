@@ -434,3 +434,10 @@ header nav {
         width:16%;
     }
 }
+@media (max-width:400px){
+    .profile-header{
+        flex-direction:column;
+        align-items:center;
+        padding-bottom:1rem;
+    }
+}
