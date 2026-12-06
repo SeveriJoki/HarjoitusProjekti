@@ -137,7 +137,12 @@ label {
 }
 
 .back-btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items:center;
+    justify-content:center;
+    flex: 0 0 auto;
+    width:2rem;
+    height:2rem;
     padding: 1rem 1rem;
     background-color:rgb(255, 255, 255);
     text-decoration: none;
@@ -192,9 +197,15 @@ footer {
     padding-inline:1rem;
     padding-top:0.5rem;
     display:flex;
-    max-height:200px;
+    height:200px;
     justify-content:space-between;
     margin: 0 1rem;
+    gap:0.5rem;
+}
+
+.post > div {
+    flex: 1;
+    min-width: 0;
 }
 hr{
     border:none;
@@ -202,12 +213,24 @@ hr{
     background:rgb(200,200,200);
     margin:0 1rem;
 }
-.post-thumbnail-image{
-    max-width: 200px;
-    max-height:200px;
+.post-thumbnail-image {
+    flex: 0 0 auto;
+    align-self: flex-start;
+    width: auto;
     height: auto;
-    width:auto;
+    max-width: 40%;
+    max-height: 200px;
     border-radius: 10px;
+}
+.post-body{
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;  
+}
+
+.post-text{
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .post:hover{
@@ -282,11 +305,11 @@ header nav {
 
 .profile-header {
     display: flex;
+
 }
 
 .profile-header-content {
-    flex: 1;
-    contain: size;          
+    flex: 1;  
     display: flex;
     flex-direction: column; 
     overflow: hidden;
