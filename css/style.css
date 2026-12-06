@@ -166,7 +166,7 @@ footer {
 }
 
 
-.post-container{
+.vertical-container{
     display:flex;
     gap:1rem;
     flex-direction:column;
@@ -199,6 +199,15 @@ hr{
 
 .post:hover{
     background-color: rgb(240,240,240);
+}
+
+.comment{
+    display:flex;
+    flex-direction:row;
+}
+
+.comment-text{
+    gap:0.5rem;
 }
 
 
@@ -250,7 +259,7 @@ header nav {
     margin-inline:auto;
     color:#0c241f;
 }
-.profile-section{
+.profile-main-section{
     display:flex;
     flex-direction:column;
     background-color:#ffffff;
@@ -301,7 +310,7 @@ header nav {
     height:1000px;
 }
 
-.profile-article{
+.profile-section{
     margin:1rem;
     background-color:white;
     border-radius:10px;
@@ -312,7 +321,7 @@ header nav {
 }
 
 
-.profile-article-header{
+.profile-section-header{
     position:sticky;
     background-color:white;
     color:black;
@@ -327,7 +336,7 @@ header nav {
     max-height:350px;
 }
 
-.post-header{
+.post-article{
     display:flex;
     justify-content:space-between;
     padding:1rem;
@@ -369,8 +378,9 @@ header nav {
     background-color:#f2f2f2;
 }
 
+
 @media (max-width: 700px){
-    .post-header{
+    .post-article{
         flex-direction:column;
     }
 }

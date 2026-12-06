@@ -21,8 +21,8 @@
         </nav>
     </header>
     <main class="main-content">
-        <section class="profile-section">
-            <article class="profile-header">
+        <section class="profile-main-section">
+            <header class="profile-header">
                 <img src="images/profile_pictures/empty_profile.png" class="profile-picture" alt="Käyttäjän profiilikuva" width="50" height="50">
                 <div class="profile-header-content">
                     <h1>Pertsa Kallio</h1>
@@ -41,10 +41,10 @@
                         </div>
                     </div>
                 </div>
-            </article>
+            </header>
             <div class="profile-main-content">
-                <article class="profile-article">
-                    <header class="profile-article-header"><h2>Minä</h2></header>
+                <section class="profile-section">
+                    <header class="profile-section-header"><h2>Minä</h2></header>
                     <div>
                         <p>Moi olen Pertsa. Asun kokkolassa ja pelaan jääkiekkoa. Tässä hieno kuva paikassa jossa kävin.</p>
                         <img src="images/post_images/mountains.jpg" class="me-section-image" alt="Pilvien takana olevia vuoristoja" width="800" height="350">
@@ -108,10 +108,10 @@
 
 
 
-                </article>
-                <article class="profile-article">
-                    <header class="profile-article-header"><h2>Kaikki Postaukseni</h2></header>
-                    <div class="post-container">
+                </section>
+                <section class="profile-section">
+                    <header class="profile-section-header"><h2>Kaikki Postaukseni</h2></header>
+                    <div class="vertical-container">
                         <a href="post.html">
                             <article class="post">
                                 <div>
@@ -125,13 +125,21 @@
                             </article>
                         </a>
                     </div>
-                </article>
-                <article class="profile-article">
+                </section>
+                <section class="profile-section">
                     <header class="profile-article-header"><h2>Kaikki Kommenttini</h2></header>
                     <div>
-
+                        <article class="comment">
+                            <div class="comment-profile-picture">
+                                <img src="images/profile_pictures/empty_profile.png" class="post-profile-picture" alt="profiilikuva" width="50" height="50">
+                            </div>
+                            <div class="vertical-container comment-text">
+                                <p><b>Petteri</b></p>
+                                <p>Hei hyvä postaus!</p>
+                            </div>
+                        </article>
                     </div>
-                </article>
+                </section>
             </div>
         </section>
     </main>
