@@ -87,6 +87,15 @@ label {
     transition: transform 0.25s ease, visibility 0s linear 0.25s;
     visibility: hidden;
 }
+
+.search-form{
+    display:flex;
+    flex-direction:column;
+}
+
+.search-form > :last-child{
+    margin-top:1rem;
+}
 .create-post-section{
     background-color:#fafafa;
     min-height: 1200px;
