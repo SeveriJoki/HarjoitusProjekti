@@ -8,25 +8,28 @@
     <title>Foorumi</title>
 </head>
 
-<aside class="sidebar closed" id="sidebar">
-    <search>
-        <h2>Etsi postauksia</h2>
-        <form action="/search" method="get" class="search-form">
-            <label for="title-search">Etsi otsikolla</label>
-            <input type="text" id="title-search" name="title">
-                
-            <label for="tag-search">Tagit</label>
-            <input type="text" id="tag-search" name="tags">
 
-            <label for="author-search">Postauksen luoja</label>
-            <input type="text" id="author-search" name="author">
-
-            <button type="submit" class="btn hover-button-alt">Etsi postauksia</button>
-        </form>
-    </search>
-</aside>
 
 <body>
+    
+    <aside class="sidebar closed" id="sidebar">
+        <search>
+            <h2>Etsi postauksia</h2>
+            <form action="/search" method="get" class="search-form">
+                <label for="title-search">Etsi otsikolla</label>
+                <input type="text" id="title-search" name="title">
+                    
+                <label for="tag-search">Tagit</label>
+                <input type="text" id="tag-search" name="tags">
+
+                <label for="author-search">Postauksen luoja</label>
+                <input type="text" id="author-search" name="author">
+
+                <button type="submit" class="btn hover-button-alt">Etsi postauksia</button>
+            </form>
+        </search>
+    </aside>
+
     <header class="body-header">
         <nav>
             <button class="navbar-button sidebar-button hover-button" id="sidebar-toggle-btn">
