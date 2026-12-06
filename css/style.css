@@ -14,7 +14,7 @@ table{
 }
 td{
     text-align:center;
-    vertical-align:center;
+    vertical-align:middle;
     border:1px solid black;
 }
 th{
@@ -23,14 +23,14 @@ th{
 }
 
 .highlight{
-    background-color:greenyellow
+    background-color:greenyellow;
 }
 
 
 
 body{
-    padding:0px;
-    margin:0px;
+    padding:0;
+    margin:0;
     background-color:#e9f6f7;
     font-family: "Segoe UI", Roboto, sans-serif;
     line-height:1.6;
@@ -159,7 +159,7 @@ footer {
 
 .posts-title{
     margin:1rem;
-    margin-left:0px;
+    margin-left:0;
 }
 .posts-top {
     padding-inline:1rem;
@@ -255,7 +255,7 @@ header nav {
     flex-direction:column;
     background-color:#ffffff;
     min-height: 1200px;
-    border: 1px solid rgb(135, 135, 135)
+    border: 1px solid rgb(135, 135, 135);
 }
 
 .profile-header {
