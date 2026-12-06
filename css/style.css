@@ -141,7 +141,7 @@ label {
 footer {
     position:relative;
     background-color:#0f171a;
-    min-height:80px;
+    min-height:120px;
     z-index:100;
 }
 .page-picker {
@@ -255,7 +255,7 @@ header nav {
 }
 
 .main-content {
-    max-width: 900px;
+    width:68%;
     margin-inline:auto;
     color:#0c241f;
 }
@@ -307,7 +307,6 @@ header nav {
 
 .profile-main-content{
     background-color:#f2f2f2;
-    height:1000px;
 }
 
 .profile-section{
@@ -315,7 +314,7 @@ header nav {
     background-color:white;
     border-radius:10px;
     padding: 0 1rem 1rem 1rem;
-    max-height: 400px;
+    max-height: 500px;
     overflow-y: scroll;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
@@ -382,5 +381,13 @@ header nav {
 @media (max-width: 700px){
     .post-article{
         flex-direction:column;
+        align-items:center;
+    }
+}
+
+@media (max-width:1200px){
+    .main-content{
+        width:100%;
+        max-width:816px;
     }
 }
