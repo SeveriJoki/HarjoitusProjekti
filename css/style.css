@@ -11,7 +11,6 @@ ul {
 }
 .table-wrapper{
     overflow-x:auto;
-    max-width:100%;
     padding-bottom:1rem;
 }
 table{
@@ -337,7 +336,7 @@ header nav {
 
 .me-section-image{
     max-width: 100%;
-    max-height:350px;
+    height:auto;
 }
 
 .post-article{
