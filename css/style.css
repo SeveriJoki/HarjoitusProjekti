@@ -74,7 +74,7 @@ label {
     top:4rem;
     left:0;
     bottom:0;
-    width: max(220px, calc((100vw - 900px) / 2));
+    width: 200px;
     z-index:1;
     background:white;
     border-right:solid 1px rgb(200, 200, 200);
@@ -389,9 +389,15 @@ header nav {
     }
 }
 
-@media (max-width:1200px){
+@media (max-width:1250px){
     .main-content{
         width:100%;
-        max-width:816px;
+        max-width:850px;
+    }
+}
+
+@media (min-width:1250px){
+    .sidebar{
+        width:16%;
     }
 }
